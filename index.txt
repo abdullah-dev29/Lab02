@@ -1,2 +1,2 @@
 This is a Simple text file created for Lab 02 task 01
-Changes maded on new branch feature1
+Changes maded on new branch master
